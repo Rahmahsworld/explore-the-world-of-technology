@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Eksplorasi Teknologi Modern: IoT, SaaS, Blockchain, VR &amp; AR | Rahmah Aulia Ramadhani</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script data-goatcounter="https://rahmahsworld.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<body class="dark">
+  <div id="bar"></div>
+
+  <nav id="mainNav">
+    <button type="button" id="menuToggle" class="menu-toggle" aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="mainNavLinks">☰ <span>Menu</span></button>
+    <div id="mainNavLinks" class="nav-links">
+      <a href="index.html" class="act" data-i18n="nav_home">Beranda</a>
+      <a href="#daftar-isi" data-i18n="nav_toc">Daftar Isi</a>
+      <a href="iot.html">IoT</a>
+      <a href="saas.html">SaaS</a>
+      <a href="blockchain.html">Blockchain</a>
+      <a href="vr.html">VR</a>
+      <a href="ar.html">AR</a>
+      <a href="perbandingan.html" data-i18n="nav_cmp">AR vs VR</a>
+      <a href="#referensi" data-i18n="nav_ref">Pustaka</a>
+      <a href="#penulis" data-i18n="nav_author">Identitas Penulis</a>
+      <a href="#saran" data-i18n="nav_feedback">Kritik &amp; Saran</a>
+      <a href="#" id="dm" role="button">☀️ Mode</a>
+      <span class="lang">
+        <button type="button" id="lgId" class="on">ID</button>
+        <button type="button" id="lgEn">EN</button>
+      </span>
+    </div>
+  </nav>
+
+  <header id="beranda">
+    <h1>Explore the World<br><span>of Technology</span></h1>
+    <p class="sub">
+      <span id="typedSubtitle"></span><span class="type-cursor" aria-hidden="true">|</span>
+    </p>
+    <a class="cta" href="#daftar-isi" data-i18n="hero_cta">Learn • Explore • Innovate →</a>
+    <div class="orb">
+      <svg viewBox="0 0 200 200" aria-hidden="true">
+        <defs><radialGradient id="gg" cx="40%" cy="35%"><stop offset="0" stop-color="#7fd6ff"/><stop offset="1" stop-color="#1e6bd6"/></radialGradient></defs>
+        <circle cx="100" cy="100" r="82" fill="url(#gg)" stroke="#bfe8ff" stroke-width="6"/>
+        <g fill="none" stroke="#bfe8ff" stroke-width="6">
+          <ellipse cx="100" cy="100" rx="38" ry="82"/>
+          <line x1="100" y1="18" x2="100" y2="182"/>
+          <line x1="18" y1="100" x2="182" y2="100"/>
+          <path d="M28 62Q100 80 172 62"/>
+          <path d="M28 138Q100 120 172 138"/>
+        </g>
+      </svg>
+      <span class="fi" style="left:8%;top:22%">☁️</span>
+      <span class="fi" style="right:6%;top:14%;animation-delay:1s">🥽</span>
+      <span class="fi" style="left:22%;bottom:4%;animation-delay:.5s">📱</span>
+      <span class="fi" style="right:20%;bottom:0;animation-delay:1.5s">🤖</span>
+    </div>
+    <div class="by" data-i18n="hero_by">✍️ Rahmah Aulia Ramadhani • Sistem Informasi, UIN Sumatera Utara • Desember 2026</div>
+  </header>
+
+  <main>
+    <div id="daftar-isi">
+      <h2 class="dh" data-i18n="toc_title">🚀 Jelajahi Materi Teknologi</h2>
+      <p class="dsub" data-i18n="toc_sub1">Pelajari lima teknologi yang berperan dalam perkembangan dunia digital.</p>
+      <p class="dsub" data-i18n="toc_sub2">Kelima teknologi ini saling melengkapi: IoT menghasilkan data, SaaS dan cloud mengolah serta menyediakannya, blockchain mengamankannya, sedangkan VR dan AR menampilkannya dalam pengalaman yang lebih nyata.</p>
+    </div>
+
+    <div class="cards">
+      <div class="card">
+        <img class="th" src="IOT.jpg" alt="Internet of Things" loading="lazy">
+        <div class="bd">
+          <h3><a href="iot.html">1. Internet of Things (IoT)</a></h3>
+          <p class="sum" data-i18n="c1_sum">Kenali cara benda sehari-hari terhubung melalui sensor dan internet untuk bertukar data serta bekerja secara otomatis.</p>
+          <div class="date" data-i18n="date_pub">📅 Terbit: 21 Desember 2026</div>
+          <a class="more" href="iot.html" data-i18n="read_more">Baca selengkapnya →</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <img class="th" src="sas.jpg" alt="Software as a Service" loading="lazy">
+        <div class="bd">
+          <h3><a href="saas.html">2. Software as a Service (SaaS)</a></h3>
+          <p class="sum" data-i18n="c2_sum">Pelajari layanan perangkat lunak berbasis cloud yang bisa dipakai lewat internet tanpa instalasi dan tanpa server sendiri.</p>
+          <div class="date" data-i18n="date_pub">📅 Terbit: 21 Desember 2026</div>
+          <a class="more" href="saas.html" data-i18n="read_more">Baca selengkapnya →</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <img class="th" src="BC.jpg" alt="Blockchain" loading="lazy">
+        <div class="bd">
+          <h3><a href="blockchain.html">3. Blockchain</a></h3>
+          <p class="sum" data-i18n="c3_sum">Pahami buku besar digital terdesentralisasi yang mencatat transaksi secara transparan dan sulit dipalsukan.</p>
+          <div class="date" data-i18n="date_pub">📅 Terbit: 21 Desember 2026</div>
+          <a class="more" href="blockchain.html" data-i18n="read_more">Baca selengkapnya →</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <img class="th" src="VR.jpg" alt="Virtual Reality" loading="lazy">
+        <div class="bd">
+          <h3><a href="vr.html">4. Virtual Reality (VR)</a></h3>
+          <p class="sum" data-i18n="c4_sum">Jelajahi teknologi yang memindahkan pengguna ke dunia virtual tiga dimensi lewat headset dan perangkat imersif.</p>
+          <div class="date" data-i18n="date_pub">📅 Terbit: 21 Desember 2026</div>
+          <a class="more" href="vr.html" data-i18n="read_more">Baca selengkapnya →</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <img class="th" src="AR.jpg" alt="Augmented Reality" loading="lazy">
+        <div class="bd">
+          <h3><a href="ar.html">5. Augmented Reality (AR)</a></h3>
+          <p class="sum" data-i18n="c5_sum">Kenali teknologi yang menambahkan objek digital ke dunia nyata melalui kamera dan layar perangkat.</p>
+          <div class="date" data-i18n="date_pub">📅 Terbit: 21 Desember 2026</div>
+          <a class="more" href="ar.html" data-i18n="read_more">Baca selengkapnya →</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <img class="th" src="ARvsVR.jpg" onerror="this.onerror=null;this.src='images.jpg'" alt="Perbandingan AR dan VR" loading="lazy">
+        <div class="bd">
+          <h3><a href="perbandingan.html" data-i18n="c6_title">6. Perbandingan Kekuatan AR dan VR</a></h3>
+          <p class="sum" data-i18n="c6_sum">Bandingkan kekuatan AR terhadap VR dari sisi persepsi, kenyamanan, interaksi, pembelajaran, dan aksesibilitas.</p>
+ 	  <div class="date" data-i18n="date_pub">📅 Terbit: 21 Desember 2026</div>
+          <a class="more" href="perbandingan.html" data-i18n="read_more">Baca selengkapnya →</a>
+        </div>
+      </div>
+    </div>
+
+    <section class="topic ref" id="referensi">
+      <h2 data-i18n="ref_title">📚 Daftar Pustaka</h2>
+      <h3 data-i18n="ref_j">A. Jurnal</h3>
+      <ul>
+        <li>An, M., Fan, Q., Yu, H., &amp; Zhao, H. (2023). Blockchain technology research and application: a systematic literature review and future trends. Journal of Data Science and Intelligent Systems, 4(1), 1–12. <a href="https://doi.org/10.47852/bonviewJDSIS32021403" target="_blank" rel="noopener">Lihat sumber ↗</a></li>
+        <li>Choudhary, A. (2024). Internet of Things: a comprehensive overview, architectures, applications, simulation tools, challenges and future directions. Discover Internet of Things, 4(1), 31. <a href="https://doi.org/10.1007/S43926-024-00084-3" target="_blank" rel="noopener">Lihat sumber ↗</a></li>
+        <li>Dhar, E., Upadhyay, U., Huang, Y., Uddin, M., Manias, G., Kyriazis, D., Wajid, U., AlShawaf, H., &amp; Syed Abdul, S. (2023). A scoping review to assess the effects of virtual reality in medical education and clinical care. Digital Health, 9. <a href="https://doi.org/10.1177/20552076231158022" target="_blank" rel="noopener">Lihat sumber ↗</a></li>
+        <li>JPTM UPR. (2026). Efektivitas Augmented Reality dan Virtual Reality pada Pendidikan Kejuruan: Systematic Literature Review. <a href="https://e-journal.upr.ac.id/index.php/JPTM/article/view/20666" target="_blank" rel="noopener">Lihat sumber ↗</a></li>
+        <li>Koumpouros, Y. (2024). Revealing the true potential and prospects of augmented reality in education. Smart Learning Environments, 11(1), 2. <a href="https://doi.org/10.1186/S40561-023-00288-0" target="_blank" rel="noopener">Lihat sumber ↗</a></li>
+        <li>Kyaw, N., Gu, M., Croft, E., &amp; Cosgun, A. (2023). Comparing Usability of Augmented Reality and Virtual Reality for Creating Virtual Bounding Boxes of Real Objects. Applied Sciences, 13(21), 11693. <a href="https://doi.org/10.3390/APP132111693" target="_blank" rel="noopener">Lihat sumber ↗</a></li>
+        <li>Li, B., &amp; Kumar, S. (2022). Managing Software-as-a-Service: Pricing and operations. Production and Operations Management, 31(6), 2588–2608. <a href="https://doi.org/10.1111/POMS.13729" target="_blank" rel="noopener">Lihat sumber ↗</a></li>
+        <li>Marougkas, A., Troussas, C., Krouska, A., &amp; Sgouropoulou, C. (2023). How personalized and effective is immersive virtual reality in education? A systematic literature review for the last decade. Multimedia Tools and Applications, 83(6), 18185–18233. <a href="https://doi.org/10.1007/S11042-023-15986-7" target="_blank" rel="noopener">Lihat sumber ↗</a></li>
+        <li>Rahman, S. M. M., Yii, K. J., Masli, E. K., &amp; Voon, M. L. (2024). The blockchain in the banking industry: a systematic review and bibliometric analysis. Cogent Business &amp; Management, 11(1). <a href="https://doi.org/10.1080/23311975.2024.2407681" target="_blank" rel="noopener">Lihat sumber ↗</a></li>
+        <li>Randhawa, R., &amp; Verma, M. (2023). A Comprehensive Review on Recent Advancements in the Field of Internet of Things, Its Challenges and Future Scope. Optoelectronics, Instrumentation and Data Processing, 59(1), 137–147. <a href="https://doi.org/10.3103/S8756699023010156" target="_blank" rel="noopener">Lihat sumber ↗</a></li>
+        <li>Rani, P., Lamba, R., Ghantasala, G. Sp., Sachdeva, R. K., Sharma, R. R., Sungheetha, A., &amp; Bathla, P. (2025). A Review of Augmented Reality in Healthcare: Innovations and Challenges. Lecture Notes in Networks and Systems, 1325 LNNS, 427–436. <a href="https://doi.org/10.1007/978-981-96-4071-3_35" target="_blank" rel="noopener">Lihat sumber ↗</a></li>
+        <li>Syahfitri, A. (2025). Internet of Things (IoT), Sejarah, Teknologi, dan Penerapannya. Uranus: Jurnal Ilmiah Teknik Elektro, Sains Dan Informatika, 3(1), 113–120. <a href="https://doi.org/10.61132/uranus.v3i1.667" target="_blank" rel="noopener">Lihat sumber ↗</a></li>
+        <li>Zaki, A., Damanik, A. P., Syahnur, E. A., Yahya, H., Naufal, M., Hibrizi, F., &amp; Khalis Nugraha, R. (2023). Implementasi Cloud Computing Berbasis Software as a Service (SaaS) Menggunakan OwnCloud Untuk Pengolahan Data Mahasiswa Sistem Informasi UINSU (Vol. 1, Number 3). Online.</li>
+      </ul>
+      <h3 data-i18n="ref_b">B. Buku</h3>
+      <ul>
+        <li>Erwin, E., et al. (2023). <i>Pengantar &amp; Penerapan Internet of Things: Konsep Dasar &amp; Penerapan IoT di berbagai Sektor</i>. PT. Sonpedia Publishing Indonesia. <a href="https://books.google.co.id/books?hl=id&amp;lr=&amp;id=93_QEAAAQBAJ&amp;oi=fnd&amp;pg=PA11" target="_blank" rel="noopener">Lihat sumber ↗</a></li>
+        <li>Lubis, M. A., et al. (2025). <i>Database Blockchain: Penyimpanan Data Terdesentralisasi untuk Aplikasi Modern</i>. CV. Gita Lentera. <a href="https://books.google.co.id/books?hl=id&amp;lr=&amp;id=Xh9gEQAAQBAJ&amp;oi=fnd&amp;pg=PP1" target="_blank" rel="noopener">Lihat sumber ↗</a></li>
+        <li>Sulianta, F. (2024). <i>Dasar &amp; Konsep Cloud Computing</i>. Feri Sulianta. <a href="https://books.google.co.id/books?hl=id&amp;lr=&amp;id=2qwzEQAAQBAJ&amp;oi=fnd&amp;pg=PA1" target="_blank" rel="noopener">Lihat sumber ↗</a></li>
+        <li>Widyastuti, A. (2026). <i>Augmented Reality (AR) dan Virtual Reality (VR)</i>. Penerbit Andi. <a href="https://www.google.co.id/books/edition/Augmented_Reality_AR_dan_Virtual_Reality/fXwGEgAAQBAJ?hl=id" target="_blank" rel="noopener">Lihat sumber ↗</a></li>
+      </ul>
+      <h3 data-i18n="ref_w">C. Sumber Pendukung dari Web</h3>
+      <ul>
+        <li>Coinvestasi. (2022). 4 Jenis Blockchain yang Perlu Kamu Ketahui! <a href="https://coinvestasi.com/belajar/4-jenis-blockchain-yang-perlu-kamu-ketahui" target="_blank" rel="noopener">Lihat sumber ↗</a></li>
+        <li>Dewaweb. (2026). Mengenal Apa itu SaaS &amp; Contoh Penerapannya dalam Aplikasi. <a href="https://blog.dewaweb.com/apa-itu-saas/#5_Alat_Desain_dan_Pemasaran" target="_blank" rel="noopener">Lihat sumber ↗</a></li>
+        <li>Hostinger. (2026). Apa itu SaaS? Penjelasan lengkap untuk pemula. <a href="https://www.hostinger.com/id/tutorial/apa-itu-saas/" target="_blank" rel="noopener">Lihat sumber ↗</a></li>
+        <li>Nesabamedia. (2026). Pengertian VR (Virtual Reality) Beserta Sejarah dan Cara Kerjanya. <a href="https://www.nesabamedia.com/pengertian-vr-virtual-reality/#Cara_Kerja_Virtual_Reality_VR" target="_blank" rel="noopener">Lihat sumber ↗</a></li>
+        <li>PT. Lintas Jaringan Nusantara. (2025). Apa Itu Augmented Reality, Sejarah Dan Cara Kerjanya. <a href="https://lintas.net.id/id/apa-itu-augmented-reality-sejarah-dan-cara-kerjanya/" target="_blank" rel="noopener">Lihat sumber ↗</a></li>
+      </ul>
+    </section>
+
+    <section class="topic" id="penulis">
+      <h2 data-i18n="au_title">Identitas Penulis</h2>
+      <div class="tw">
+        <table style="min-width:0">
+          <tr><td><b data-i18n="au_name">Nama</b></td><td>Rahmah Aulia Ramadhani (0702262068)</td></tr>
+          <tr><td><b data-i18n="au_univ">Perguruan Tinggi</b></td><td>Universitas Islam Negeri Sumatera Utara</td></tr>
+          <tr><td><b data-i18n="au_fac">Fakultas</b></td><td data-i18n="au_fac_v">Sains dan Teknologi</td></tr>
+          <tr><td><b data-i18n="au_prodi">Program Studi</b></td><td data-i18n="au_prodi_v">Sistem Informasi</td></tr>
+          <tr><td><b data-i18n="au_mk">Mata Kuliah</b></td><td data-i18n="au_mk_v">Pengantar Teknologi Informasi</td></tr>
+        </table>
+      </div>
+    </section>
+
+    <section class="topic" id="saran">
+      <h2 data-i18n="fb_title">Kritik &amp; Saran</h2>
+      <p data-i18n="fb_sub">Ada masukan untuk blog ini? Kirim lewat form di bawah, ya, kawan!</p>
+      <form action="https://formspree.io/f/myejdwwp" method="POST">
+        <input type="text" name="nama" placeholder="Nama" data-ph="ph_name" required>
+        <input type="email" name="email" placeholder="Email" required>
+        <select name="jenis">
+          <option value="Saran" data-i18n="opt_saran">Saran</option>
+          <option value="Kritik" data-i18n="opt_kritik">Kritik</option>
+        </select>
+        <textarea name="pesan" rows="5" placeholder="Tulis pesanmu di sini..." data-ph="ph_msg" required></textarea>
+        <button class="send" type="submit" data-i18n="fb_btn">Kirim Pesan ✉️</button>
+      </form>
+    </section>
+
+      </main>
+
+  <footer>
+    © 2026 Rahmah Aulia Ramadhani • Program Studi Sistem Informasi, Fakultas Sains dan Teknologi, UIN Sumatera Utara
+    <br><small>👥 Total kunjungan: <b id="gcTotal">…</b></small>
+  </footer>
+
+  <div id="lb"><img alt=""></div>
+  <button id="top" onclick="scrollTo({top:0})" aria-label="Kembali ke atas">↑</button>
+  <script src="app.js"></script>
+</body>
+</html>

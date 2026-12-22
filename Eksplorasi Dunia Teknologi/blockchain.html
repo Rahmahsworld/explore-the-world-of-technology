@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Blockchain | Eksplorasi Teknologi Modern</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script data-goatcounter="https://rahmahsworld.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<body class="dark">
+  <div id="bar"></div>
+
+  <nav id="mainNav">
+    <button type="button" id="menuToggle" class="menu-toggle" aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="mainNavLinks">☰ <span>Menu</span></button>
+    <div id="mainNavLinks" class="nav-links">
+      <a href="index.html" data-i18n="nav_home">Beranda</a>
+      <a href="index.html#daftar-isi" data-i18n="nav_toc">Daftar Isi</a>
+      <a href="#" id="dm" role="button">☀️ Mode</a>
+      <span class="lang">
+        <button type="button" id="lgId" class="on">ID</button>
+        <button type="button" id="lgEn">EN</button>
+      </span>
+    </div>
+  </nav>
+
+  <main>
+    <section class="topic" id="materi-blockchain">
+      <h2>Blockchain</h2>
+      <figure>
+        <img src="BC.jpg" alt="Ilustrasi Blockchain" loading="lazy">
+        <figcaption>Ilustrasi Blockchain</figcaption>
+      </figure>
+
+      <h3 id="s3-1">Pengertian Blockchain</h3>
+      <p>Di tengah meningkatnya kebutuhan akan keamanan dan transparansi data digital, muncul teknologi Blockchain sebagai inovasi pencatatan digital yang tersebar (terdesentralisasi). Teknologi ini menyimpan catatan transaksi secara permanen dan transparan di berbagai komputer jaringan (node), sehingga keabsahan transaksi dapat dipastikan dengan akurat tanpa bergantung pada pihak berwenang sentral. Karena keunggulan tersebut, blockchain dipandang sebagai katalis perubahan global dan mulai diadopsi secara luas oleh berbagai institusi keuangan untuk memperkuat digitalisasi layanan mereka.</p>
+
+      <h3 id="s3-2">Sejarah dan Perkembangan Blockchain</h3>
+      <p>Evolusi teknologi blockchain berkembang dari teori kriptografi menjadi fondasi sistem digital modern:</p>
+      <ul>
+        <li><b>1991 (Konsep Awal): </b>Stuart Haber dan W. Scott Stornetta memperkenalkan konsep rantai blok yang diamankan secara kriptografi untuk memberi cap waktu (timestamp) pada dokumen digital agar tidak dapat diubah.</li>
+        <li><b>2008 (Gagasan Modern): </b>Sosok atau kelompok dengan nama samaran Satoshi Nakamoto menerbitkan whitepaper Bitcoin yang memadukan kriptografi, jaringan peer-to-peer, dan mekanisme konsensus guna menciptakan sistem transaksi terdesentralisasi tanpa perantara.</li>
+        <li><b>2009 (Peluncuran): </b>Jaringan Bitcoin resmi diluncurkan sebagai implementasi pertama teknologi blockchain di dunia nyata.</li>
+        <li><b>2015 (Era Smart Contract): </b>Vitalik Buterin dan tim meluncurkan Ethereum, memperluas fungsi blockchain dari sekadar pencatatan transaksi keuangan menjadi platform untuk menjalankan kontrak pintar (smart contract) dan aplikasi terdesentralisasi (dApps).</li>
+        <li><b>Era Modern: </b>Pemanfaatan blockchain kini meluas ke luar sektor kripto, seperti manajemen rantai pasok (supply chain), keuangan terdesentralisasi (DeFi), NFT, sistem pemungutan suara, hingga pencatatan data kesehatan dan identitas digital.</li>
+      </ul>
+
+      <h3 id="s3-3">Cara Kerja Blockchain</h3>
+      <p>Keamanan dan keandalan blockchain dicapai melalui rangkaian proses verifikasi yang sistematis:</p>
+      <ol>
+        <li><b>Inisiasi Transaksi:</b> Pengguna mengirimkan permintaan transaksi atau data ke dalam jaringan peer-to-peer yang terdiri atas banyak komputer (node).</li>
+        <li><b>Verifikasi (Konsensus):</b> Seluruh node memeriksa keabsahan transaksi menggunakan mekanisme konsensus (seperti Proof of Work atau Proof of Stake) tanpa perantara pihak ketiga seperti bank.</li>
+        <li><b>Pembentukan Blok:</b> Transaksi yang telah terverifikasi dihimpun bersama transaksi lain ke dalam satu "blok" data baru.</li>
+        <li><b>Penghubungan Kriptografi (Hash):</b> Setiap blok diberi kode unik (hash) sekaligus memuat hash dari blok sebelumnya. Keterkaitan inilah yang membentuk rantai blok (blockchain) sehingga data sulit diubah tanpa memengaruhi blok-blok berikutnya.</li>
+        <li><b>Pencatatan Permanen:</b> Blok baru ditambahkan ke buku besar digital (ledger) yang salinannya didistribusikan dan disinkronkan ke seluruh node dalam jaringan, sehingga bersifat transparan dan tahan terhadap pemalsuan.</li>
+      </ol>
+
+      <h3 id="s3-4">Jenis dan Contoh Blockchain</h3>
+      <p>Berdasarkan hak akses dan pengelolaannya, blockchain terbagi menjadi empat jenis utama:</p>
+      <ul>
+        <li><b>Blockchain Publik: </b>Terbuka bagi siapa saja untuk berpartisipasi. Contoh: Bitcoin, Litecoin, dan Ethereum.</li>
+        <li><b>Blockchain Privat: </b>Akses dibatasi untuk satu organisasi atau pihak tertentu. Contoh: MultiChain dan Hyperledger Fabric.</li>
+        <li><b>Blockchain Konsorsium: </b>Dikelola bersama oleh beberapa organisasi. Contoh: Corda dan Quorum.</li>
+        <li><b>Blockchain Hibrida: </b>Menggabungkan elemen publik dan privat sesuai kebutuhan. Contoh: Dragonchain.</li>
+      </ul>
+
+          </section>
+
+        <section class="topic" id="glosarium-blockchain">
+      <h2>Glosarium Blockchain</h2>
+            <details class="kd-item" data-term="Hash">
+        <summary>Hash</summary>
+        <p style="margin-top:8px">Kode unik hasil olahan data. Kalau data berubah sedikit saja, hash-nya ikut berubah.</p>
+      </details>
+
+      <details class="kd-item" data-term="Konsensus">
+        <summary>Konsensus</summary>
+        <p style="margin-top:8px">Mekanisme kesepakatan antarnode untuk menyatakan sebuah transaksi sah, misalnya Proof of Work atau Proof of Stake.</p>
+      </details>
+
+      <details class="kd-item" data-term="Node">
+        <summary>Node</summary>
+        <p style="margin-top:8px">Satu komputer yang ikut menyimpan salinan data di jaringan blockchain.</p>
+      </details>
+
+      <details class="kd-item" data-term="Smart contract">
+        <summary>Smart contract</summary>
+        <p style="margin-top:8px">Kontrak digital yang berjalan otomatis ketika syarat yang disepakati terpenuhi.</p>
+      </details>
+    </section>
+
+    <section class="topic" id="simulasi-blockchain">
+      <h2>Simulasi Interaktif: Blockchain Mini</h2>
+      <p>Ubah isi salah satu blok, lalu lihat apa yang terjadi pada blok-blok sesudahnya. (Hash di sini versi sederhana, khusus untuk simulasi.)</p>
+      <div id="bcs"></div>
+      <button type="button" class="send" id="bcr" style="margin-top:10px;padding:8px 20px">Reset</button>
+    </section>
+
+    <section class="topic" id="challenge-blockchain">
+      <h2>Tantangan Blockchain</h2>
+      <p>Sebuah koperasi menemukan catatan transaksinya pernah diubah diam-diam oleh admin yang memegang satu-satunya database. Anggota ingin catatan yang sulit dimanipulasi dan bisa diverifikasi bersama. Apa solusinya?</p>
+      <div id="bcChallenge">
+        <button type="button" class="tc-opt" data-p="10" data-w="Tepat. Mengubah satu blok mengubah hash dan merusak blok sesudahnya, sehingga manipulasi mudah terdeteksi, seperti pada simulasi blockchain.">
+          Memakai pencatatan berbasis blockchain: salinan buku besar tersebar di banyak node dan tiap blok terhubung lewat hash.
+        </button>
+        <button type="button" class="tc-opt" data-p="4" data-w="Membantu menahan akses dari luar, tetapi admin tetap bisa mengubah data tanpa ketahuan.">
+          Membuat kata sandi admin lebih panjang pada database yang sama.
+        </button>
+        <button type="button" class="tc-opt" data-p="1" data-w="Masalah yang sama bisa terulang karena data tetap terpusat pada satu pihak dan satu salinan.">
+          Mengganti admin tanpa mengubah sistem pencatatan.
+        </button>
+        <p id="bcChRes" style="margin-top:10px;font-weight:700"></p>
+      </div>
+    </section>
+
+    <section class="topic" id="kesimpulan-blockchain">
+      <h2>Kesimpulan</h2>
+      <p>Blockchain menyediakan buku besar digital terdesentralisasi yang saling terhubung melalui hash kriptografi dan mekanisme konsensus di banyak node, sehingga pencatatan transaksi menjadi transparan, tahan pemalsuan, dan tidak bergantung pada satu perantara pusat.</p>
+    </section>
+
+    <section class="topic ref" id="sumber-blockchain">
+      <h2>Sumber Materi Blockchain</h2>
+      <ul>
+        <li>An, M., Fan, Q., Yu, H., &amp; Zhao, H. (2023). Blockchain technology research and application: a systematic literature review and future trends. <i>Journal of Data Science and Intelligent Systems</i>, 4(1), 1–12. <a href="https://doi.org/10.47852/bonviewJDSIS32021403" target="_blank" rel="noopener">Lihat sumber ↗</a></li>
+        <li>Coinvestasi. (2022). 4 Jenis Blockchain yang Perlu Kamu Ketahui! <a href="https://coinvestasi.com/belajar/4-jenis-blockchain-yang-perlu-kamu-ketahui" target="_blank" rel="noopener">Lihat sumber ↗</a></li>
+        <li>Lubis, M. A., Al Anshori, M. A. I., Khairunnisa, K., Ardiansyah, M., Schouten, F. S., Huda, M. M., Suardi, C., Arnomo, S. A., Nopriandi, H., &amp; Imandeka, E. (2025). <i>Database Blockchain: Penyimpanan Data Terdesentralisasi untuk Aplikasi Modern</i>. CV. Gita Lentera. <a href="https://books.google.co.id/books?hl=id&amp;lr=&amp;id=Xh9gEQAAQBAJ&amp;oi=fnd&amp;pg=PP1&amp;dq=sejarah+blockchain&amp;ots=rA-ArkxSOo&amp;sig=USfkbnf19KwJxAtbOXnWauEtHso&amp;redir_esc=y#v=onepage&amp;q=sejarah%20blockchain&amp;f=false" target="_blank" rel="noopener">Lihat sumber ↗</a></li>
+        <li>Rahman, S. M. M., Yii, K. J., Masli, E. K., &amp; Voon, M. L. (2024). The blockchain in the banking industry: a systematic review and bibliometric analysis. <i>Cogent Business &amp; Management</i>, 11(1). <a href="https://doi.org/10.1080/23311975.2024.2407681" target="_blank" rel="noopener">Lihat sumber ↗</a></li>
+      </ul>
+      <a class="back-home" href="index.html" data-i18n="back_home">← Kembali ke Beranda</a>
+    </section>
+  </main>
+
+  <footer>
+    © 2026 Rahmah Aulia Ramadhani • Program Studi Sistem Informasi, Fakultas Sains dan Teknologi, UIN Sumatera Utara
+  </footer>
+
+  <div id="lb"><img alt=""></div>
+  <button id="top" onclick="scrollTo({top:0})" aria-label="Kembali ke atas">↑</button>
+
+  <script src="app.js"></script>
+  <script>
+    (function () {
+      const $ = id => document.getElementById(id);
+
+      if (window.Prog) window.Prog.markRead('blockchain');
+
+      document.querySelectorAll('#glosarium-blockchain details.kd-item').forEach(d => {
+        d.addEventListener('toggle', () => {
+          if (d.open && window.Prog && d.dataset.term) {
+            window.Prog.markTerm(d.dataset.term);
+          }
+        });
+      });
+
+      const H = t => {
+        let h = 5381;
+        for (const c of t) h = ((h << 5) + h + c.charCodeAt(0)) >>> 0;
+        return h.toString(16).padStart(8, '0');
+      };
+      const D = ['Rahmah kirim 10 ke Aisyah', 'Aisyah kirim 4 ke Budi', 'Budi kirim 2 ke Citra'];
+      let cur = [...D];
+      const chain = a => {
+        let p = '00000000';
+        return a.map(d => {
+          const h = H(p + d);
+          p = h;
+          return h;
+        });
+      };
+      const OR = chain(D);
+      const bcs = $('bcs');
+      const els = cur.map((d, i) => {
+        const e = document.createElement('div');
+        e.style.cssText = 'border:2px solid #22a559;border-radius:12px;padding:12px;margin:8px 0;transition:.3s';
+        e.innerHTML = '<b>Blok ' + (i + 1) + '</b><textarea rows="2" style="margin-top:6px"></textarea><code class="p" style="font-size:13px;word-break:break-all;display:block;margin-top:6px"></code><code class="h" style="font-size:13px;word-break:break-all;display:block;margin-top:4px"></code><div class="st" style="font-weight:600;margin-top:6px"></div>';
+        const t = e.querySelector('textarea');
+        t.value = d;
+        t.oninput = () => {
+          cur[i] = t.value;
+          upd();
+        };
+        bcs.appendChild(e);
+        return e;
+      });
+
+      function upd() {
+        const c = chain(cur);
+        els.forEach((e, i) => {
+          const ok = c[i] === OR[i];
+          e.style.borderColor = ok ? '#22a559' : '#d64545';
+          e.style.background = ok ? 'transparent' : 'rgba(214,69,69,.1)';
+          e.querySelector('.p').textContent = 'Hash sebelumnya: ' + (i ? c[i - 1] : '00000000');
+          e.querySelector('.h').textContent = 'Hash blok ini: ' + c[i];
+          e.querySelector('.st').textContent = ok ? '✅ Valid' : '❌ Rusak: data atau blok sebelumnya berubah';
+        });
+      }
+      upd();
+      $('bcr').onclick = () => {
+        cur = [...D];
+        els.forEach((e, i) => {
+          e.querySelector('textarea').value = D[i];
+        });
+        upd();
+      };
+
+      let done = false;
+      document.querySelectorAll('#bcChallenge .tc-opt').forEach(btn => {
+        btn.addEventListener('click', () => {
+          if (done) return;
+          done = true;
+          const p = +btn.dataset.p;
+          if (window.Prog) window.Prog.markChallenge('bc-3', p);
+          document.querySelectorAll('#bcChallenge .tc-opt').forEach(b => {
+            const bp = +b.dataset.p;
+            if (bp === 10) b.classList.add('best');
+            else if (b === btn) b.classList.add('bad');
+            const note = document.createElement('div');
+            note.style.marginTop = '6px';
+            note.style.fontSize = '13.5px';
+            note.textContent = '+' + bp + ' poin. ' + b.dataset.w;
+            b.appendChild(note);
+          });
+          $('bcChRes').textContent = p === 10
+            ? '🎉 Skor kamu: ' + p + ' / 10 poin!'
+            : 'Skor kamu: ' + p + ' / 10 poin.';
+        });
+      });
+    })();
+  </script>
+</body>
+</html>

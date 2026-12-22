@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Internet of Things (IoT) | Eksplorasi Teknologi Modern</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script data-goatcounter="https://rahmahsworld.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<body class="dark">
+  <div id="bar"></div>
+
+  <nav id="mainNav">
+    <button type="button" id="menuToggle" class="menu-toggle" aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="mainNavLinks">☰ <span>Menu</span></button>
+    <div id="mainNavLinks" class="nav-links">
+      <a href="index.html" data-i18n="nav_home">Beranda</a>
+      <a href="index.html#daftar-isi" data-i18n="nav_toc">Daftar Isi</a>
+      <a href="#" id="dm" role="button">☀️ Mode</a>
+      <span class="lang">
+        <button type="button" id="lgId" class="on">ID</button>
+        <button type="button" id="lgEn">EN</button>
+      </span>
+    </div>
+  </nav>
+
+  <main>
+  <section class="topic" id="materi-iot">
+      <h2>Internet of Things (IoT)</h2>
+      <figure>
+        <img src="IOT.jpg" alt="Ilustrasi Internet of Things" loading="lazy">
+        <figcaption>Ilustrasi Internet of Things</figcaption>
+      </figure>
+
+      <h3 id="s1-1">Pengertian Internet of Things (IoT)</h3>
+      <p>Perkembangan teknologi informasi dalam beberapa tahun terakhir melahirkan berbagai inovasi yang mengubah cara hidup manusia. Salah satu yang paling menonjol adalah Internet of Things (IoT), yaitu konsep yang menghubungkan jaringan informasi dengan objek fisik maupun lokasi nyata (dikenal sebagai 'things') guna mendukung berbagai kebutuhan di masa depan. Secara teknis, IoT merupakan jaringan yang terdiri atas sensor, aktuator, Radio Frequency Identification (RFID), perangkat lunak, penyimpanan data, serta konektivitas untuk mengumpulkan dan menganalisis informasi dalam memantau maupun mengendalikan lingkungan tertentu. Integrasi teknologi pendukung seperti komputasi kuantum dan nanoteknologi juga turut mendorong peningkatan kecepatan pemrosesan, akurasi penginderaan, serta kapasitas penyimpanan perangkat IoT.</p>
+
+      <h3 id="s1-2">Sejarah dan Perkembangan IoT</h3>
+      <p>Konsep IoT tidak muncul secara instan, melainkan melalui tahapan evolusi yang panjang dari eksperimen sederhana hingga ekosistem global seperti saat ini:</p>
+      <ul>
+        <li><b>1980: </b>Cikal bakal IoT dimulai ketika para programmer di Universitas Carnegie Mellon menghubungkan mesin penjual Coca-Cola ke internet untuk memantau suhu pendingin dan ketersediaan stok minuman secara daring.</li>
+        <li><b>1997: </b>Paul Saffo menyampaikan gagasan awal mengenai potensi besar teknologi sensor di masa mendatang.</li>
+        <li><b>1999: </b>Istilah Internet of Things (IoT) pertama kali diperkenalkan oleh Kevin Ashton dalam konteks pemanfaatan teknologi RFID.</li>
+        <li><b>Era Modern: </b>Berkat kemajuan perangkat seluler, cloud computing, Wi-Fi, sensor pintar, dan kode QR, IoT berkembang pesat dan diterapkan di berbagai sektor mulai dari rumah pintar, kesehatan, transportasi (seperti mobil otonom dan e-tiket), hingga kota pintar dengan perhatian khusus pada keamanan data dari ancaman siber.</li>
+      </ul>
+
+      <h3 id="s1-3">Cara Kerja Teknologi IoT</h3>
+      <p>Agar dapat beroperasi secara otomatis tanpa pengawasan manusia secara terus menerus, teknologi IoT bekerja melalui alur berikut:</p>
+      <ol>
+        <li><b>Identitas Unik:</b> Setiap perangkat memiliki pengenal unik, misalnya alamat IP atau pengenal pada protokol lain seperti Zigbee dan Bluetooth LE, agar dapat dikenali di dalam jaringan.</li>
+        <li><b>Komunikasi Otomatis (M2M):</b> Perangkat dilengkapi sensor, perangkat lunak, dan sistem operasi untuk menjalankan perintah pemrograman serta berkomunikasi secara mandiri antarperangkat (machine-to-machine).</li>
+        <li><b>Pengumpulan dan Pengiriman Data:</b> Sensor mengumpulkan serta memproses data berdasarkan perubahan variabel lingkungan, lalu mengirimkannya melalui jaringan untuk dianalisis.</li>
+        <li><b>Pengawasan dan Keamanan:</b> Manusia berperan sebagai pengawas yang dapat mengendalikan perangkat dari jarak jauh, didukung perlindungan privasi melalui manajemen identitas, autentikasi, dan otorisasi.</li>
+      </ol>
+
+      <h3 id="s1-4">Contoh Penerapan Internet of Things (IoT)</h3>
+      <p>Berdasarkan cara kerja tersebut, IoT kini telah diterapkan secara luas di berbagai bidang kehidupan sehari-hari:</p>
+      <ol>
+        <li><b>Rumah Pintar (Smart Home):</b> Perangkat rumah tangga seperti lampu pintar, kamera keamanan, dan termostat yang dapat dikontrol melalui aplikasi ponsel. Contoh: Google Nest dan Amazon Echo (Alexa).</li>
+        <li><b>Kesehatan (Healthcare):</b> Perangkat medis yang memantau kondisi pasien dan mengirimkan data ke dokter secara real-time. Contoh: Fitbit dan monitor tekanan darah pintar.</li>
+        <li><b>Industri (Industrial IoT / IIoT):</b> Pemanfaatan sensor pabrik untuk memantau kinerja mesin dan proses produksi guna mencegah kerusakan mendadak. Contoh: sistem predictive maintenance.</li>
+        <li><b>Transportasi Cerdas (Smart Transportation):</b> Kendaraan yang terintegrasi dengan GPS, sensor jalan, dan aplikasi navigasi. Contoh: mobil otonom seperti Tesla.</li>
+        <li><b>Pertanian Cerdas (Smart Agriculture):</b> Penggunaan sensor untuk memantau kelembapan tanah, suhu, dan kebutuhan nutrisi tanaman secara otomatis. Contoh: sistem irigasi otomatis berbasis IoT.</li>
+        <li><b>Kota Pintar (Smart Cities):</b> Penerapan IoT untuk mengelola lalu lintas, pencahayaan jalan, dan pengumpulan sampah agar lebih efisien. Contoh: sistem parkir cerdas dan lampu lalu lintas pintar.</li>
+      </ol>
+         </section>
+
+    <section class="topic" id="glosarium-iot">
+      <h2>Glosarium IoT</h2>
+
+      <details class="kd-item" data-term="Aktuator">
+        <summary>Aktuator</summary>
+        <p style="margin-top:8px">Komponen yang melakukan tindakan fisik berdasarkan perintah, misalnya pompa air atau motor.</p>
+      </details>
+
+      <details class="kd-item" data-term="M2M">
+        <summary>M2M (Machine-to-Machine)</summary>
+        <p style="margin-top:8px">Komunikasi antarperangkat yang berjalan otomatis tanpa campur tangan manusia.</p>
+      </details>
+
+      <details class="kd-item" data-term="RFID">
+        <summary>RFID</summary>
+        <p style="margin-top:8px">Radio Frequency Identification: teknologi pengenal objek lewat gelombang radio menggunakan tag.</p>
+      </details>
+
+      <details class="kd-item" data-term="Sensor">
+        <summary>Sensor</summary>
+        <p style="margin-top:8px">Alat yang menangkap data dari lingkungan, seperti suhu, gerak, atau cahaya.</p>
+      </details>
+    </section>
+
+    <section class="topic" id="simulasi-iot">
+      <h2>Simulasi Interaktif: Kebun Pintar Berbasis IoT</h2>
+      <p>Geser tiga sensor di bawah, lalu lihat data berjalan dari sensor sampai ke aplikasi, dan perangkat mana yang menyala otomatis.</p>
+      <div class="simbox">
+        <label>🌡️ Suhu udara: <b id="tv">28</b>°C</label>
+        <input type="range" id="ts" min="20" max="40" value="28">
+        <label>💧 Kelembapan tanah: <b id="mv">60</b>%</label>
+        <input type="range" id="ms" min="0" max="100" value="60">
+        <label>☀️ Cahaya: <b id="lv">70</b>%</label>
+        <input type="range" id="ls" min="0" max="100" value="70">
+        <div class="flow" id="flow">
+          <span>📡 Sensor</span><i>→</i><span>🌐 Internet</span><i>→</i><span>☁️ Cloud</span><i>→</i><span>📱 Aplikasi</span>
+        </div>
+        <div class="acts">
+          <div id="aPump"></div>
+          <div id="aFan"></div>
+          <div id="aLamp"></div>
+        </div>
+        <div id="iMsg" style="margin-top:10px;font-size:14px"></div>
+      </div>
+      <p style="font-size:14px;color:var(--mu)">Aturan contoh: tanah di bawah 30% → pompa menyala; suhu di atas 32°C → kipas menyala; cahaya di bawah 30% → lampu tumbuh menyala.</p>
+    </section>
+
+    <section class="topic" id="challenge-iot">
+      <h2>Tantangan IoT</h2>
+      <p>Kebun cabai pintar milikmu tiba-tiba menyalakan pompa air tengah malam, padahal tidak ada perintah dari aplikasi. Ternyata kata sandi perangkat masih bawaan pabrik dan bisa diakses lewat internet. Apa penanganan terbaik?</p>
+      <div id="iotChallenge">
+        <button type="button" class="tc-opt" data-p="10" data-w="Tepat. IoT bekerja lewat jaringan, sehingga identitas, autentikasi, dan otorisasi harus dijaga agar perangkat tidak dikendalikan pihak lain.">
+          Ganti kata sandi bawaan, aktifkan autentikasi dan otorisasi pengguna, lalu perbarui firmware perangkat.
+        </button>
+        <button type="button" class="tc-opt" data-p="3" data-w="Aman, tetapi kamu kehilangan manfaat otomatisasi dan pemantauan jarak jauh. Masalahnya ada di keamanan, bukan di teknologinya.">
+          Cabut semua sensor dan kembali menyiram secara manual selamanya.
+        </button>
+        <button type="button" class="tc-opt" data-p="0" data-w="Berbahaya. Perangkat yang bisa diakses siapa saja dapat disalahgunakan dan menjadi pintu masuk serangan siber.">
+          Biarkan saja, toh tanamannya tetap tersiram.
+        </button>
+        <p id="iotChRes" style="margin-top:10px;font-weight:700"></p>
+      </div>
+    </section>
+
+    <section class="topic" id="kesimpulan-iot">
+      <h2>Kesimpulan</h2>
+      <p>Internet of Things (IoT) menghubungkan objek fisik dengan jaringan dan internet melalui sensor, aktuator, konektivitas, serta sistem pemrosesan agar dapat memantau lingkungan, bertukar data secara otomatis, dan dikendalikan dari jarak jauh dengan tetap memperhatikan aspek keamanan data.</p>
+    </section>
+
+    <section class="topic ref" id="sumber-iot">
+      <h2>Sumber Materi IoT</h2>
+      <ul>
+        <li>Choudhary, A. (2024). Internet of Things: a comprehensive overview, architectures, applications, simulation tools, challenges and future directions. <i>Discover Internet of Things</i>, 4(1), 31. <a href="https://doi.org/10.1007/S43926-024-00084-3" target="_blank" rel="noopener">Lihat sumber ↗</a></li>
+        <li>Erwin, E., Datya, A. I., Nurohim, N., Sepriano, S., Waryono, W., Adhicandra, I., Budihartono, E., &amp; Purnawati, N. W. (2023). <i>Pengantar &amp; Penerapan Internet of Things: Konsep Dasar &amp; Penerapan IoT di berbagai Sektor</i>. PT. Sonpedia Publishing Indonesia. <a href="https://books.google.co.id/books?hl=id&amp;lr=&amp;id=93_QEAAAQBAJ&amp;oi=fnd&amp;pg=PA11&amp;dq=contoh+penerapan+iot+di+kehidupan+sehari+hari&amp;ots=QWGy1sp79F&amp;sig=uyO4B8jgEguQxWHZmc9YI_MRwto&amp;redir_esc=y#v=onepage&amp;q=contoh%20penerapan%20iot%20di%20kehidupan%20sehari%20hari&amp;f=false" target="_blank" rel="noopener">Lihat sumber ↗</a></li>
+        <li>Randhawa, R., &amp; Verma, M. (2023). A Comprehensive Review on Recent Advancements in the Field of Internet of Things, Its Challenges and Future Scope. <i>Optoelectronics, Instrumentation and Data Processing</i>, 59(1), 137–147. <a href="https://doi.org/10.3103/S8756699023010156" target="_blank" rel="noopener">Lihat sumber ↗</a></li>
+        <li>Syahfitri, A. (2025). Internet of Things (IoT), Sejarah, Teknologi, dan Penerapannya. <i>Uranus: Jurnal Ilmiah Teknik Elektro, Sains Dan Informatika</i>, 3(1), 113–120. <a href="https://doi.org/10.61132/uranus.v3i1.667" target="_blank" rel="noopener">Lihat sumber ↗</a></li>
+      </ul>
+      <a class="back-home" href="index.html" data-i18n="back_home">← Kembali ke Beranda</a>
+    </section>
+  </main>
+
+  <footer>
+    © 2026 Rahmah Aulia Ramadhani • Program Studi Sistem Informasi, Fakultas Sains dan Teknologi, UIN Sumatera Utara
+  </footer>
+
+  <div id="lb"><img alt=""></div>
+  <button id="top" onclick="scrollTo({top:0})" aria-label="Kembali ke atas">↑</button>
+
+  <script src="app.js"></script>
+  <script>
+    (function () {
+      const $ = id => document.getElementById(id);
+
+      // Tandai materi IoT dibaca saat halaman dibuka
+      if (window.Prog) window.Prog.markRead('iot');
+
+      // Catat istilah glosarium yang dibuka
+      document.querySelectorAll('#glosarium-iot details.kd-item').forEach(d => {
+        d.addEventListener('toggle', () => {
+          if (d.open && window.Prog && d.dataset.term) {
+            window.Prog.markTerm(d.dataset.term);
+          }
+        });
+      });
+
+      function setA(el, on, name, msg) {
+        el.className = on ? 'on' : '';
+        el.textContent = (on ? '✅ ' : '⏸️ ') + name + ': ' + msg;
+      }
+      function iotSim() {
+        const t = +$('ts').value, m = +$('ms').value, l = +$('ls').value;
+        $('tv').textContent = t;
+        $('mv').textContent = m;
+        $('lv').textContent = l;
+        const p = m < 30, f = t > 32, lp = l < 30;
+        setA($('aPump'), p, '💧 Pompa air', p ? 'menyala' : 'mati');
+        setA($('aFan'), f, '🌀 Kipas', f ? 'menyala' : 'mati');
+        setA($('aLamp'), lp, '💡 Lampu tumbuh', lp ? 'menyala' : 'mati');
+        const w = [];
+        if (p) w.push('tanah kering, pompa dinyalakan');
+        if (f) w.push('suhu tinggi, kipas dinyalakan');
+        if (lp) w.push('cahaya kurang, lampu tumbuh dinyalakan');
+        $('iMsg').textContent = w.length
+          ? '🔔 Notifikasi ke ponsel: ' + w.join('; ') + '.'
+          : '✅ Semua kondisi normal. Data tetap dikirim ke cloud secara berkala.';
+        document.querySelectorAll('#flow span').forEach((e, i) => {
+          e.classList.remove('on');
+          setTimeout(() => e.classList.add('on'), i * 180);
+          setTimeout(() => e.classList.remove('on'), i * 180 + 500);
+        });
+      }
+      ['ts', 'ms', 'ls'].forEach(id => $(id).addEventListener('input', iotSim));
+      iotSim();
+
+      let done = false;
+      document.querySelectorAll('#iotChallenge .tc-opt').forEach(btn => {
+        btn.addEventListener('click', () => {
+          if (done) return;
+          done = true;
+          const p = +btn.dataset.p;
+          if (window.Prog) window.Prog.markChallenge('iot-1', p);
+          document.querySelectorAll('#iotChallenge .tc-opt').forEach(b => {
+            const bp = +b.dataset.p;
+            if (bp === 10) b.classList.add('best');
+            else if (b === btn) b.classList.add('bad');
+            const note = document.createElement('div');
+            note.style.marginTop = '6px';
+            note.style.fontSize = '13.5px';
+            note.textContent = '+' + bp + ' poin. ' + b.dataset.w;
+            b.appendChild(note);
+          });
+          const isPerfect = p === 10; // atau p * 10 === 100
+          $('iotChRes').textContent = isPerfect
+          ? '🎉 Skor kamu: ' + p + ' / 10 poin! Sempurna!'
+          : 'Skor kamu: ' + p + ' / 10 poin.';
+        });
+      });
+    })();
+  </script>
+</body>
+</html>

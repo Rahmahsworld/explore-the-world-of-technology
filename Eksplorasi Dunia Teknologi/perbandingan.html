@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Perbandingan Kekuatan AR dan VR | Eksplorasi Teknologi Modern</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script data-goatcounter="https://rahmahsworld.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<body class="dark">
+  <div id="bar"></div>
+
+  <nav id="mainNav">
+    <button type="button" id="menuToggle" class="menu-toggle" aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="mainNavLinks">☰ <span>Menu</span></button>
+    <div id="mainNavLinks" class="nav-links">
+      <a href="index.html" data-i18n="nav_home">Beranda</a>
+      <a href="index.html#daftar-isi" data-i18n="nav_toc">Daftar Isi</a>
+      <a href="#" id="dm" role="button">☀️ Mode</a>
+      <span class="lang">
+        <button type="button" id="lgId" class="on">ID</button>
+        <button type="button" id="lgEn">EN</button>
+      </span>
+    </div>
+  </nav>
+
+  <main>
+  <section class="topic" id="materi-perbandingan">
+      <h2>Perbandingan Kekuatan AR dan VR</h2>
+      <figure>
+        <img src="ARvsVR.jpg" onerror="this.onerror=null;this.src='images.jpg'" alt="Perbandingan AR dan VR" loading="lazy">
+        <figcaption>Perbedaan VR dan AR</figcaption>
+      </figure>
+
+      <h3 id="s6-1">Tabel Perbandingan</h3>
+      <p>Meskipun sama-sama mengolah pengalaman visual berbasis komputer, AR dan VR memiliki keunggulan yang saling melengkapi sesuai konteks penggunaannya. Berikut ringkasan perbandingan keduanya:</p>
+      <div class="tw"><table><tr><th>Aspek Kekuatan</th><th>Keunggulan AR (Augmented Reality)</th><th>Perbandingan / Catatan terhadap VR</th></tr><tr><td><b>Pandangan &amp; Persepsi Dunia Nyata</b></td><td>Menampilkan elemen digital langsung di atas dunia nyata melalui lensa tembus pandang (see-through), sehingga pengguna melihat objek asli secara jelas dan alami.</td><td>VR menampilkan dunia nyata hanya lewat fitur passthrough berbasis kamera. Kualitasnya bergantung pada perangkat, dan pada sebagian perangkat resolusinya lebih rendah atau berwarna abu-abu.</td></tr><tr><td><b>Kenyamanan Visual (Visual Comfort)</b></td><td>Dinilai lebih nyaman secara visual oleh partisipan karena tidak terisolasi dari lingkungan fisik sekitar.</td><td>VR berpotensi memicu kelelahan visual atau motion sickness / cybersickness saat melihat tampilan kamera atau simulasi tertentu.</td></tr><tr><td><b>Interaksi Gestur Alami &amp; Tanpa Kontroler</b></td><td>Menggunakan gestur tangan alami (seperti tap, grab, dan pinch) tanpa perlu memegang kontroler khusus, sehingga terasa lebih menyatu dengan ruang fisik.</td><td>VR mengandalkan handheld motion controllers dengan tombol/pemicu yang lebih presisi dan responsif, tetapi memerlukan adaptasi awal terhadap kontroler.</td></tr><tr><td><b>Pemahaman Visual &amp; Tugas Multi-Level</b></td><td>Membantu memvisualisasikan konsep kompleks dan tugas multi-level (misalnya anatomi gigi dan desain sirkuit logika) yang dilaporkan membantu pemahaman siswa.</td><td>VR sangat unggul untuk simulasi berisiko tinggi dan imersi penuh (seperti bedah ortopedi atau keselamatan konstruksi), sementara AR menonjol untuk visualisasi kontekstual dan tugas multi-level.</td></tr><tr><td><b>Pembelajaran Mandiri &amp; Aksesibilitas</b></td><td>Mendukung pembelajaran mandiri yang fleksibel dan dapat diterapkan pada konteks dengan keterbatasan sumber daya.</td><td>VR sering menghadapi kendala biaya setup awal perangkat keras/lunak yang relatif tinggi.</td></tr></table></div>
+  
+      <h3 id="s6-2">Video Penjelasan</h3>
+      <div class="vid"><iframe src="https://www.youtube.com/embed/HRkhpjQ7IaE" title="VR dan AR, apa bedanya" loading="lazy" allowfullscreen></iframe></div>
+      <div class="cap">Sumber video: Yusuf, C. (2020, 13 Agustus). Virtual Reality (VR) dan Augmented Reality (AR), Apa sih Perbedaannya?? | VR Indonesia [Video]. YouTube. <a href="https://www.youtube.com/watch?v=HRkhpjQ7IaE" target="_blank" rel="noopener">https://www.youtube.com/watch?v=HRkhpjQ7IaE</a></div>
+    </section>
+
+    <section class="topic" id="challenge-perbandingan">
+      <h2>Tantangan Perbandingan AR dan VR</h2>
+      <p>Seorang teknisi pabrik harus membaca data suhu mesin langsung di atas mesin yang sedang ia periksa, sambil tetap sadar akan sekelilingnya. Teknologi mana yang paling cocok?</p>
+      <div id="perbandinganChallenge">
+        <button type="button" class="tc-opt" data-p="3" data-w="VR memutus pandangan dari dunia nyata sehingga kurang cocok untuk bekerja langsung di depan mesin.">
+          VR, karena pengalamannya paling imersif.
+        </button>
+        <button type="button" class="tc-opt" data-p="0" data-w="Blockchain untuk pencatatan terdesentralisasi, bukan untuk menampilkan informasi di atas objek nyata.">
+          Blockchain, karena datanya aman.
+        </button>
+        <button type="button" class="tc-opt" data-p="10" data-w="Tepat. AR tetap terhubung dengan lingkungan dan menempelkan data di atas objek nyata, sedangkan VR menggantikan seluruh pandangan.">
+          AR, karena menampilkan informasi digital di atas pandangan dunia nyata.
+        </button>
+        <p id="perbandinganChRes" style="margin-top:10px;font-weight:700"></p>
+      </div>
+    </section>
+
+    <section class="topic" id="kesimpulan-perbandingan">
+      <h2>Kesimpulan</h2>
+      <p>AR menambahkan lapisan digital pada dunia nyata, sedangkan VR menggantikan seluruh pandangan pengguna dengan dunia virtual. AR lebih mudah diakses dan tetap terhubung dengan lingkungan, sementara VR unggul untuk simulasi berisiko tinggi dan imersi penuh.</p>
+    </section>
+
+    <section class="topic ref" id="sumber-perbandingan">
+      <h2>Sumber Materi Perbandingan AR dan VR</h2>
+      <ul>
+        <li>Kyaw, N., Gu, M., Croft, E., &amp; Cosgun, A. (2023). Comparing Usability of Augmented Reality and Virtual Reality for Creating Virtual Bounding Boxes of Real Objects. Applied Sciences, 13(21), 11693. <a href="https://doi.org/10.3390/APP132111693" target="_blank" rel="noopener">Lihat sumber ↗</a></li>
+        <li>JPTM UPR. (2026). Efektivitas Augmented Reality dan Virtual Reality pada Pendidikan Kejuruan: Systematic Literature Review. <a href="https://e-journal.upr.ac.id/index.php/JPTM/article/view/20666" target="_blank" rel="noopener">Lihat sumber ↗</a></li>
+              <li>Yusuf, C. (2020, 13 Agustus). <i>Virtual Reality (VR) dan Augmented Reality (AR), Apa sih Perbedaannya?? | VR Indonesia</i> [Video]. YouTube. <a href="https://www.youtube.com/watch?v=HRkhpjQ7IaE" target="_blank" rel="noopener">Lihat sumber ↗</a></li>
+      </ul>
+      <a class="back-home" href="index.html" data-i18n="back_home">← Kembali ke Beranda</a>
+    </section>
+  </main>
+
+  <footer>
+    © 2026 Rahmah Aulia Ramadhani • Program Studi Sistem Informasi, Fakultas Sains dan Teknologi, UIN Sumatera Utara
+  </footer>
+
+  <div id="lb"><img alt=""></div>
+  <button id="top" onclick="scrollTo({top:0})" aria-label="Kembali ke atas">↑</button>
+
+  <script src="app.js"></script>
+  <script>
+    (function () {
+      const $ = id => document.getElementById(id);
+
+      // Tandai materi dibaca saat halaman dibuka
+      if (window.Prog) window.Prog.markRead('perbandingan');
+
+
+
+      let done = false;
+      document.querySelectorAll('#perbandinganChallenge .tc-opt').forEach(btn => {
+        btn.addEventListener('click', () => {
+          if (done) return;
+          done = true;
+          const p = +btn.dataset.p;
+          if (window.Prog) window.Prog.markChallenge('perbandingan-1', p);
+          document.querySelectorAll('#perbandinganChallenge .tc-opt').forEach(b => {
+            const bp = +b.dataset.p;
+            if (bp === 10) b.classList.add('best');
+            else if (b === btn) b.classList.add('bad');
+            const note = document.createElement('div');
+            note.style.marginTop = '6px';
+            note.style.fontSize = '13.5px';
+            note.textContent = '+' + bp + ' poin. ' + b.dataset.w;
+            b.appendChild(note);
+          });
+          $('perbandinganChRes').textContent = p === 10
+            ? '🎉 Skor kamu: ' + p + ' / 10 poin! Sempurna!'
+            : 'Skor kamu: ' + p + ' / 10 poin.';
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
