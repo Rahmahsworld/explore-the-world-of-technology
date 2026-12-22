@@ -171,6 +171,8 @@ const Prog = (() => {
   };
 })();
 
+window.Prog = Prog; // agar bisa dipanggil dari halaman materi
+
 let curLang = 'id';
 try { curLang = localStorage.getItem('lang') || 'id'; } catch (e) {}
 
