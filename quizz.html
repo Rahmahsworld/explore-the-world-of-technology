@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kuis Akhir | Eksplorasi Teknologi Modern</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script data-goatcounter="https://rahmahsworld.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<body class="dark">
+  <div id="bar"></div>
+
+  <nav id="mainNav">
+    <button type="button" id="menuToggle" class="menu-toggle" aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="mainNavLinks">☰ <span>Menu</span></button>
+    <div id="mainNavLinks" class="nav-links">
+      <a href="index.html" data-i18n="nav_home">Beranda</a>
+      <a href="index.html#daftar-isi" data-i18n="nav_toc">Daftar Isi</a>
+      <a href="#" id="dm" role="button">☀️ Mode</a>
+      <span class="lang">
+        <button type="button" id="lgId" class="on">ID</button>
+        <button type="button" id="lgEn">EN</button>
+      </span>
+    </div>
+  </nav>
+
+  <main>
+    <section class="topic">
+      <h2>🧠 Kuis Akhir</h2>
+      <p>Jawab 10 soal dari semua materi. Jawaban pertamamu yang dihitung.</p>
+      <div id="soal"></div>
+      <p id="skor" style="font-weight:700" aria-live="polite"></p>
+      <button type="button" class="send" id="ulang">Ulangi Kuis</button><br>
+      <a class="back-home" href="index.html" data-i18n="back_home">← Kembali ke Beranda</a>
+    </section>
+  </main>
+
+  <footer>
+    © 2026 Rahmah Aulia Ramadhani • Program Studi Sistem Informasi, Fakultas Sains dan Teknologi, UIN Sumatera Utara
+  </footer>
+
+  <div id="lb"><img alt=""></div>
+  <button id="top" onclick="scrollTo({top:0})" aria-label="Kembali ke atas">↑</button>
+
+  <script src="app.js"></script>
+  <script>
+    (function () {
+      const Q = [["Siapa yang pertama kali memperkenalkan istilah Internet of Things pada 1999?", ["Paul Saffo", "Kevin Ashton", "Larry Ellison", "Jaron Lanier"], 1, "Kevin Ashton memakai istilah itu dalam konteks teknologi RFID."], ["Pada sistem irigasi otomatis, komponen yang menyalakan pompa air disebut …", ["Aktuator", "Sensor", "Tag RFID", "Node"], 0, "Aktuator melakukan tindakan fisik, sedangkan sensor hanya menangkap data."], ["Manakah contoh layanan SaaS untuk manajemen proyek?", ["Hyperledger Fabric", "Sensorama", "Trello", "Zigbee"], 2, "Trello dipakai lewat internet untuk mengatur tugas dan progres tim."], ["Perusahaan mana yang sukses membuktikan model bisnis SaaS pada awal 2000-an?", ["VPL Research", "Google Nest", "Dragonchain", "Salesforce"], 3, "Salesforce.com membuktikan perangkat lunak bisa dijual dan dipakai sepenuhnya secara daring."], ["Apa yang menghubungkan satu blok dengan blok sebelumnya pada blockchain?", ["Kata sandi admin", "Hash blok sebelumnya", "Alamat IP pengguna", "Nomor transaksi bank"], 1, "Setiap blok memuat hash blok sebelumnya sehingga terbentuk rantai."], ["Blockchain yang dikelola bersama oleh beberapa organisasi disebut blockchain …", ["Publik", "Privat", "Konsorsium", "Hibrida"], 2, "Contoh blockchain konsorsium adalah Corda dan Quorum."], ["VR yang hanya memakai monitor biasa, keyboard, dan mouse termasuk kategori …", ["Non-imersif", "Semi-imersif", "Sepenuhnya imersif", "See-through"], 0, "VR non-imersif tidak memerlukan headset."], ["Simulasi Sensorama yang diciptakan pada 1956 merupakan karya …", ["Ivan Sutherland", "Stuart Haber", "Vitalik Buterin", "Morton Heilig"], 3, "Morton Heilig membuat Sensorama sebagai perangkat multisensor."], ["Metode AR untuk memetakan lingkungan sekaligus menentukan posisi perangkat adalah …", ["RFID", "SLAM", "M2M", "Proof of Stake"], 1, "SLAM adalah singkatan dari Simultaneous Localization and Mapping."], ["Menurut tabel perbandingan, apa salah satu kelebihan AR dibandingkan VR?", ["Selalu memakai kontroler tombol", "Menutup seluruh pandangan pengguna", "Pengguna tetap melihat lingkungan nyata", "Memberi imersi paling penuh"], 2, "AR menambahkan elemen digital di atas dunia nyata tanpa mengisolasi pengguna."]];
+      const box = document.getElementById('soal'), skor = document.getElementById('skor');
+      const el = (tag, text, parent) => {
+        const e = document.createElement(tag);
+        e.textContent = text;
+        parent.appendChild(e);
+        return e;
+      };
+      function mulai() {
+        let benar = 0, jawab = 0;
+        box.innerHTML = '';
+        skor.textContent = '';
+        Q.forEach(([soal, opsi, kunci, alasan], i) => {
+          const d = el('div', '', box);
+          el('h3', (i + 1) + '. ' + soal, d);
+          const tombol = opsi.map(o => {
+            const b = el('button', o, d);
+            b.type = 'button';
+            b.className = 'tc-opt';
+            return b;
+          });
+          const ket = el('p', '', d);
+          tombol.forEach((b, n) => b.onclick = () => {
+            tombol.forEach(t => t.disabled = true);
+            tombol[kunci].classList.add('best');
+            if (n === kunci) benar++; else b.classList.add('bad');
+            ket.textContent = (n === kunci ? '✅ Benar. ' : '❌ Kurang tepat. ') + alasan;
+            if (++jawab === Q.length) skor.textContent = '🎉 Skor akhir kamu: ' + benar * 10 + ' / 100';
+          });
+        });
+      }
+      document.getElementById('ulang').onclick = () => { mulai(); scrollTo({ top: 0 }); };
+      mulai();
+    })();
+  </script>
+</body>
+</html>
