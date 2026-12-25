@@ -311,9 +311,9 @@ document.addEventListener('DOMContentLoaded', () => {
     lb.onclick = () => { lb.style.display = 'none'; };
   }
 
-  const gc = document.getElementById('gcTotal');
+    const gc = document.getElementById('gcTotal');
   if (gc) {
-    fetch('https://rahmahsworld.goatcounter.com/counter/' + encodeURIComponent('/explore-technology') + '.json')
+    fetch('https://rahmahsworld.goatcounter.com/counter/TOTAL.json')
       .then(r => r.json())
       .then(d => { gc.textContent = d.count || '–'; })
       .catch(() => { gc.textContent = '–'; });
