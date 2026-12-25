@@ -93,11 +93,92 @@
     </section>
 
     <section class="topic" id="simulasi-blockchain">
-      <h2>Simulasi Interaktif: Blockchain Mini</h2>
-      <p>Ubah isi salah satu blok, lalu lihat apa yang terjadi pada blok-blok sesudahnya. (Hash di sini versi sederhana, khusus untuk simulasi.)</p>
-      <div id="bcs"></div>
-      <button type="button" class="send" id="bcr" style="margin-top:10px;padding:8px 20px">Reset</button>
-    </section>
+  <h2>Simulasi Interaktif: Blockchain Mini (SHA-256)</h2>
+  <p>Ubah isi salah satu blok, lalu lihat bagaimana sidik jari digital (<b>SHA-256 asli</b> via Web Crypto API) berubah total dan memutus rantai blok-blok sesudahnya.</p>
+  
+  <div id="bcs" style="display:grid; gap:14px; margin-top:12px;"></div>
+  
+  <button type="button" class="send" id="bcr" style="margin-top:14px; padding:8px 20px;">Reset</button>
+</section>
+
+<script>
+async function hitungSHA256(teks) {
+  const buf = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(teks));
+  return Array.from(new Uint8Array(buf)).map(b => b.toString(16).padStart(2, '0')).join('');
+}
+
+(async () => {
+  const wadah = document.getElementById('bcs');
+  const btnReset = document.getElementById('bcr');
+  if (!wadah || !btnReset) return;
+
+  const dataAwal = [
+    'Blok #1 (Genesis): Rahmah mengirim 50 koin ke Budi',
+    'Blok #2: Budi mengirim 20 koin ke Siti',
+    'Blok #3: Siti mengirim 10 koin ke Andi'
+  ];
+
+  let rantaiValid = [];
+
+  async function inisialisasi() {
+    rantaiValid = [];
+    let prev = '0'.repeat(64);
+    for (let i = 0; i < dataAwal.length; i++) {
+      const hash = await hitungSHA256((i + 1) + prev + dataAwal[i]);
+      rantaiValid.push({ data: dataAwal[i], prev, hash });
+      prev = hash;
+    }
+    gambarKartu();
+  }
+
+  function gambarKartu() {
+    wadah.innerHTML = rantaiValid.map((blk, idx) => `
+      <div id="blkCard${idx}" style="padding:14px; border-radius:12px; border:2px solid #22a559; background:rgba(34,165,89,0.08); transition:.2s;">
+        <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:6px; margin-bottom:6px;">
+          <strong>📦 Blok #${idx + 1} ${idx === 0 ? '(Genesis Block)' : ''}</strong>
+          <span id="blkStatus${idx}" style="font-size:13px; font-weight:700; color:#22a559;">✅ Valid</span>
+        </div>
+        <label style="font-size:14px;">Data Transaksi:</label>
+        <input type="text" id="blkInput${idx}" value="${blk.data}" style="margin-top:4px;">
+        <p style="font-size:12.5px; margin:8px 0 2px; word-break:break-all;"><b>Previous Hash:</b> <code id="blkPrev${idx}">${blk.prev}</code></p>
+        <p style="font-size:12.5px; margin:4px 0 0; word-break:break-all;"><b>Hash (SHA-256):</b> <code id="blkHash${idx}">${blk.hash}</code></p>
+      </div>
+    `).join('');
+
+    dataAwal.forEach((_, idx) => {
+      document.getElementById('blkInput' + idx).addEventListener('input', validasiRantai);
+    });
+  }
+
+  async function validasiRantai() {
+    let prevSekarang = '0'.repeat(64);
+    let rantaiMasihUtuh = true;
+
+    for (let i = 0; i < dataAwal.length; i++) {
+      const isi = document.getElementById('blkInput' + i).value;
+      const hashBaru = await hitungSHA256((i + 1) + prevSekarang + isi);
+      const cocokDenganAsli = (hashBaru === rantaiValid[i].hash) && rantaiMasihUtuh;
+
+      if (!cocokDenganAsli) rantaiMasihUtuh = false;
+
+      const card = document.getElementById('blkCard' + i);
+      const status = document.getElementById('blkStatus' + i);
+      document.getElementById('blkPrev' + i).textContent = prevSekarang;
+      document.getElementById('blkHash' + i).textContent = hashBaru;
+
+      card.style.borderColor = cocokDenganAsli ? '#22a559' : '#d64545';
+      card.style.background = cocokDenganAsli ? 'rgba(34,165,89,0.08)' : 'rgba(214,69,69,0.12)';
+      status.style.color = cocokDenganAsli ? '#22a559' : '#d64545';
+      status.textContent = cocokDenganAsli ? '✅ Valid' : '❌ Rusak / Tidak Valid';
+
+      prevSekarang = hashBaru;
+    }
+  }
+
+  btnReset.onclick = inisialisasi;
+  await inisialisasi();
+})();
+</script>
 
     <section class="topic" id="challenge-blockchain">
       <h2>Tantangan Blockchain</h2>
@@ -155,58 +236,7 @@
         });
       });
 
-      const H = t => {
-        let h = 5381;
-        for (const c of t) h = ((h << 5) + h + c.charCodeAt(0)) >>> 0;
-        return h.toString(16).padStart(8, '0');
-      };
-      const D = ['Rahmah kirim 10 ke Aisyah', 'Aisyah kirim 4 ke Budi', 'Budi kirim 2 ke Citra'];
-      let cur = [...D];
-      const chain = a => {
-        let p = '00000000';
-        return a.map(d => {
-          const h = H(p + d);
-          p = h;
-          return h;
-        });
-      };
-      const OR = chain(D);
-      const bcs = $('bcs');
-      const els = cur.map((d, i) => {
-        const e = document.createElement('div');
-        e.style.cssText = 'border:2px solid #22a559;border-radius:12px;padding:12px;margin:8px 0;transition:.3s';
-        e.innerHTML = '<b>Blok ' + (i + 1) + '</b><textarea rows="2" style="margin-top:6px"></textarea><code class="p" style="font-size:13px;word-break:break-all;display:block;margin-top:6px"></code><code class="h" style="font-size:13px;word-break:break-all;display:block;margin-top:4px"></code><div class="st" style="font-weight:600;margin-top:6px"></div>';
-        const t = e.querySelector('textarea');
-        t.value = d;
-        t.oninput = () => {
-          cur[i] = t.value;
-          upd();
-        };
-        bcs.appendChild(e);
-        return e;
-      });
-
-      function upd() {
-        const c = chain(cur);
-        els.forEach((e, i) => {
-          const ok = c[i] === OR[i];
-          e.style.borderColor = ok ? '#22a559' : '#d64545';
-          e.style.background = ok ? 'transparent' : 'rgba(214,69,69,.1)';
-          e.querySelector('.p').textContent = 'Hash sebelumnya: ' + (i ? c[i - 1] : '00000000');
-          e.querySelector('.h').textContent = 'Hash blok ini: ' + c[i];
-          e.querySelector('.st').textContent = ok ? '✅ Valid' : '❌ Rusak: data atau blok sebelumnya berubah';
-        });
-      }
-      upd();
-      $('bcr').onclick = () => {
-        cur = [...D];
-        els.forEach((e, i) => {
-          e.querySelector('textarea').value = D[i];
-        });
-        upd();
-      };
-
-      let done = false;
+            let done = false;
       document.querySelectorAll('#bcChallenge .tc-opt').forEach(btn => {
         btn.addEventListener('click', () => {
           if (done) return;
