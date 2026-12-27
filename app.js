@@ -1,7 +1,7 @@
 const I18N = {
   id: {
     nav_home: 'Beranda', nav_toc: 'Daftar Isi', nav_cmp: 'AR vs VR',
-    nav_ref: 'Pustaka', nav_author: 'Identitas Penulis', nav_feedback: 'Kritik & Saran',
+    nav_ref: 'Pustaka', nav_author: 'Tentang Saya', nav_feedback: 'Kritik & Saran',
     back_home: '← Kembali ke Beranda',
     hero_cta: 'Learn • Explore • Innovate →',
     hero_by: '✍️ Rahmah Aulia Ramadhani • Sistem Informasi, UIN Sumatera Utara • Desember 2026',
@@ -21,14 +21,14 @@ const I18N = {
     ref_title: '📚 Daftar Pustaka', ref_j: 'A. Jurnal', ref_b: 'B. Buku', ref_w: 'C. Sumber Pendukung dari Web',
     fb_title: 'Kritik & Saran', fb_sub: 'Ada masukan untuk blog ini? Kirim lewat form di bawah, ya, kawan!',
     ph_name: 'Nama', ph_msg: 'Tulis pesanmu di sini...', opt_saran: 'Saran', opt_kritik: 'Kritik', fb_btn: 'Kirim Pesan ✉️',
-    au_title: 'Identitas Penulis', au_name: 'Nama', au_univ: 'Perguruan Tinggi',
+    au_title: 'Tentang Saya', au_name: 'Nama', au_univ: 'Perguruan Tinggi',
     au_fac: 'Fakultas', au_fac_v: 'Sains dan Teknologi',
     au_prodi: 'Program Studi', au_prodi_v: 'Sistem Informasi',
     au_mk: 'Mata Kuliah', au_mk_v: 'Pengantar Teknologi Informasi'
   },
   en: {
     nav_home: 'Home', nav_toc: 'Contents', nav_cmp: 'AR vs VR',
-    nav_ref: 'References', nav_author: 'Author', nav_feedback: 'Feedback',
+    nav_ref: 'References', nav_author: 'About Me', nav_feedback: 'Feedback',
     back_home: '← Back to Home',
     hero_cta: 'Learn • Explore • Innovate →',
     hero_by: '✍️ Rahmah Aulia Ramadhani • Information Systems, UIN Sumatera Utara • December 2026',
@@ -48,7 +48,7 @@ const I18N = {
     ref_title: '📚 References', ref_j: 'A. Journals', ref_b: 'B. Books', ref_w: 'C. Web Sources',
     fb_title: 'Feedback & Suggestions', fb_sub: 'Have thoughts about this blog? Send a message using the form below!',
     ph_name: 'Name', ph_msg: 'Write your message here...', opt_saran: 'Suggestion', opt_kritik: 'Critique', fb_btn: 'Send Message ✉️',
-    au_title: 'Author Profile', au_name: 'Name', au_univ: 'University',
+    au_title: 'About Me', au_name: 'Name', au_univ: 'University',
     au_fac: 'Faculty', au_fac_v: 'Science and Technology',
     au_prodi: 'Study Program', au_prodi_v: 'Information Systems',
     au_mk: 'Course', au_mk_v: 'Introduction to Information Technology'

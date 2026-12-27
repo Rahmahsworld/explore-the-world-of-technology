@@ -15,6 +15,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+  <script src="script.js"></script>
   <script data-goatcounter="https://rahmahsworld.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </head>
 <body class="dark">
@@ -33,7 +34,7 @@
       <a href="perbandingan.html" data-i18n="nav_cmp">AR vs VR</a>
       <a href="kuis.html">Kuis</a>
       <a href="#referensi" data-i18n="nav_ref">Pustaka</a>
-      <a href="#penulis" data-i18n="nav_author">Identitas Penulis</a>
+      <a href="#penulis" data-i18n="nav_author">Tentang Saya</a>
       <a href="#saran" data-i18n="nav_feedback">Kritik &amp; Saran</a>
       <a href="#" id="dm" role="button">☀️ Mode</a>
       <span class="lang">
@@ -44,29 +45,11 @@
   </nav>
 
   <header id="beranda">
-    <h1>Explore the World<br><span>of Technology</span></h1>
-    <p class="sub">
-      <span id="typedSubtitle"></span><span class="type-cursor" aria-hidden="true">|</span>
-    </p>
-    <a class="cta" href="#daftar-isi" data-i18n="hero_cta">Learn • Explore • Innovate →</a>
-    <div class="orb">
-      <svg viewBox="0 0 200 200" aria-hidden="true">
-        <defs><radialGradient id="gg" cx="40%" cy="35%"><stop offset="0" stop-color="#7fd6ff"/><stop offset="1" stop-color="#1e6bd6"/></radialGradient></defs>
-        <circle cx="100" cy="100" r="82" fill="url(#gg)" stroke="#bfe8ff" stroke-width="6"/>
-        <g fill="none" stroke="#bfe8ff" stroke-width="6">
-          <ellipse cx="100" cy="100" rx="38" ry="82"/>
-          <line x1="100" y1="18" x2="100" y2="182"/>
-          <line x1="18" y1="100" x2="182" y2="100"/>
-          <path d="M28 62Q100 80 172 62"/>
-          <path d="M28 138Q100 120 172 138"/>
-        </g>
-      </svg>
-      <span class="fi" style="left:8%;top:22%">☁️</span>
-      <span class="fi" style="right:6%;top:14%;animation-delay:1s">🥽</span>
-      <span class="fi" style="left:22%;bottom:4%;animation-delay:.5s">📱</span>
-      <span class="fi" style="right:20%;bottom:0;animation-delay:1.5s">🤖</span>
-    </div>
-    <div class="by" data-i18n="hero_by">✍️ Rahmah Aulia Ramadhani • Sistem Informasi, UIN Sumatera Utara • Desember 2026</div>
+    <header>
+  <h1>Explore the World of <span>Technology</span></h1>
+  <p class="sub"><span id="typedSubtitle"></span><span class="type-cursor">|</span></p>
+  <p class="by" data-i18n="hero_by">Rahmah Aulia Ramadhani • Sistem Informasi, UIN Sumatera Utara • Desember 2026</p>
+</header>
   </header>
 
   <main>
@@ -179,18 +162,57 @@
       </ul>
     </section>
 
-    <section class="topic" id="penulis">
-      <h2 data-i18n="au_title">Identitas Penulis</h2>
-      <div class="tw">
-        <table style="min-width:0">
-          <tr><td><b data-i18n="au_name">Nama</b></td><td>Rahmah Aulia Ramadhani (0702262068)</td></tr>
-          <tr><td><b data-i18n="au_univ">Perguruan Tinggi</b></td><td>Universitas Islam Negeri Sumatera Utara</td></tr>
-          <tr><td><b data-i18n="au_fac">Fakultas</b></td><td data-i18n="au_fac_v">Sains dan Teknologi</td></tr>
-          <tr><td><b data-i18n="au_prodi">Program Studi</b></td><td data-i18n="au_prodi_v">Sistem Informasi</td></tr>
-          <tr><td><b data-i18n="au_mk">Mata Kuliah</b></td><td data-i18n="au_mk_v">Pengantar Teknologi Informasi</td></tr>
-        </table>
-      </div>
-    </section>
+    <section class="topic" id="identitas">
+  <h2 data-i18n="au_title">Tentang Saya</h2>
+  <div class="author-garden">
+    <div>
+      <p>Halo! Saya <b>Rahmah Aulia Ramadhani</b>, mahasiswi Sistem Informasi yang membangun ruang catatan digital ini untuk merangkum dan mensimulasikan teknologi modern secara interaktif.</p>
+      <ul class="author-timeline">
+        <li><span data-i18n="au_name">Nama</span><div><b>Rahmah Aulia Ramadhani</b> (0702262068)</div></li>
+        <li><span data-i18n="au_univ">Perguruan Tinggi</span><div>Universitas Islam Negeri Sumatera Utara</div></li>
+        <li><span data-i18n="au_fac">Fakultas</span><div data-i18n="au_fac_v">Sains dan Teknologi</div></li>
+        <li><span data-i18n="au_prodi">Program Studi</span><div data-i18n="au_prodi_v">Sistem Informasi</div></li>
+        <li><span data-i18n="au_mk">Mata Kuliah</span><div data-i18n="au_mk_v">Pengantar Teknologi Informasi</div></li>
+      </ul>
+    </div>
+    <div class="mascot-wrap">
+  <svg xmlns="http://w3.org" viewBox="0 0 240 240" width="210" height="210" role="img" aria-label="Maskot Jerapah Menggigit Chip Teknologi">
+    <circle cx="120" cy="118" r="96" fill="#E6EEF9" stroke="#C5D8F2" stroke-width="3"/>
+    <path d="M58 205 Q64 135 76 92 L112 96 Q104 148 106 205 Z" fill="#F6BD41" stroke="#5C3A18" stroke-width="3" stroke-linejoin="round"/>
+    <ellipse cx="83" cy="126" rx="7" ry="9" transform="rotate(-12 83 126)" fill="#9E5822"/>
+    <ellipse cx="95" cy="150" rx="8" ry="10" transform="rotate(10 95 150)" fill="#9E5822"/>
+    <ellipse cx="77" cy="172" rx="7" ry="9" transform="rotate(-8 77 172)" fill="#9E5822"/>
+    <ellipse cx="92" cy="190" rx="6" ry="7" fill="#9E5822"/>
+    <line x1="80" y1="54" x2="72" y2="33" stroke="#5C3A18" stroke-width="4.5" stroke-linecap="round"/>
+    <circle cx="71" cy="31" r="6" fill="#9E5822" stroke="#5C3A18" stroke-width="2.5"/>
+    <line x1="102" y1="52" x2="106" y2="31" stroke="#5C3A18" stroke-width="4.5" stroke-linecap="round"/>
+    <circle cx="107" cy="29" r="6" fill="#9E5822" stroke="#5C3A18" stroke-width="2.5"/>
+    <path d="M68 62 Q46 54 48 68 Q52 78 70 74 Z" fill="#F6BD41" stroke="#5C3A18" stroke-width="3"/>
+    <path d="M114 60 Q135 50 135 64 Q132 74 114 72 Z" fill="#F6BD41" stroke="#5C3A18" stroke-width="3"/>
+    <rect x="66" y="50" width="54" height="54" rx="24" fill="#F6BD41" stroke="#5C3A18" stroke-width="3"/>
+    <ellipse cx="105" cy="91" rx="24" ry="16" fill="#FDE6B0" stroke="#5C3A18" stroke-width="3"/>
+    <circle cx="104" cy="87" r="2.3" fill="#5C3A18"/>
+    <circle cx="115" cy="87" r="2.3" fill="#5C3A18"/>
+    <circle cx="84" cy="70" r="5" fill="#1F2937"/>
+    <circle cx="85.5" cy="68.5" r="1.8" fill="#FFFFFF"/>
+    <circle cx="106" cy="69" r="5" fill="#1F2937"/>
+    <circle cx="107.5" cy="67.5" r="1.8" fill="#FFFFFF"/>
+    <g transform="rotate(-14 156 106)">
+      <rect x="112" y="84" width="88" height="44" rx="6" fill="#1E7E53" stroke="#124730" stroke-width="3"/>
+      <rect x="120" y="128" width="72" height="7" rx="2" fill="#FACC15" stroke="#854D0E" stroke-width="1.5"/>
+      <rect x="122" y="94" width="14" height="22" rx="2" fill="#1E293B"/>
+      <rect x="142" y="94" width="14" height="22" rx="2" fill="#1E293B"/>
+      <rect x="162" y="94" width="14" height="22" rx="2" fill="#1E293B"/>
+      <rect x="180" y="94" width="12" height="22" rx="2" fill="#1E293B"/>
+    </g>
+    <path d="M106 96 Q116 104 123 95" fill="none" stroke="#5C3A18" stroke-width="3" stroke-linecap="round"/>
+  </svg>
+  <div class="mascot-caption">
+    Ingin menjelajahi teknologi dari sudut pandang yang lebih tinggi?<br>
+    Kunjungi <b>rahmahsworld.my.id</b>!
+  </div>
+  </div>
+</section>
 
     <section class="topic" id="saran">
       <h2 data-i18n="fb_title">Kritik &amp; Saran</h2>
@@ -209,13 +231,46 @@
 
       </main>
 
-  <footer>
-    © 2026 Rahmah Aulia Ramadhani • Program Studi Sistem Informasi, Fakultas Sains dan Teknologi, UIN Sumatera Utara
-    <br><small>👥 Total kunjungan: <b id="gcTotal">…</b></small>
-  </footer>
+  <div class="wave-wrap" aria-hidden="true">
+  <svg viewBox="0 0 1440 100" preserveAspectRatio="none">
+    <path fill="#93D5FA" d="M0,45 C240,95 480,0 720,45 C960,90 1200,10 1440,50 L1440,100 L0,100 Z"></path>
+  </svg>
+</div>
+<footer>
+  <div class="footer-grid">
+    <div>
+      <strong style="font-size:17px;">🦒 Rahmah's World</strong>
+      <p style="margin-top:6px;opacity:.9;">Catatan eksplorasi dan simulasi interaktif teknologi digital modern.<br>Program Studi Sistem Informasi, UIN Sumatera Utara.</p>
+    </div>
+    <div>
+      <h4>Materi Utama</h4>
+      <ul>
+        <li><a href="iot.html">Internet of Things (IoT)</a></li>
+        <li><a href="saas.html">Software as a Service</a></li>
+        <li><a href="blockchain.html">Blockchain & SHA-256</a></li>
+        <li><a href="vr.html">Virtual Reality (VR)</a></li>
+        <li><a href="ar.html">Augmented Reality (AR)</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Navigasi</h4>
+      <ul>
+        <li><a href="index.html">Beranda</a></li>
+        <li><a href="perbandingan.html">AR vs VR</a></li>
+        <li><a href="kuis.html">Kuis Akhir</a></li>
+        <li><a href="index.html#identitas">Tentang Saya</a></li>
+      </ul>
+    </div>
+  </div>
+  <div style="border-top:1px solid rgba(15,41,66,.15);padding-top:14px;">
+    © 2026 Rahmah Aulia Ramadhani • <span id="gcBox">👥 Total kunjungan: <b id="gcTotal">…</b></span>
+  </div>
+</footer>
 
-  <div id="lb"><img alt=""></div>
-  <button id="top" onclick="scrollTo({top:0})" aria-label="Kembali ke atas">↑</button>
-  <script src="app.js"></script>
+<button id="top" title="Ke atas" onclick="scrollTo({top:0,behavior:'smooth'})">↑</button>
+<div id="lb"><img alt=""></div>
+
+<script src="script.js"></script>
+<script data-goatcounter="https://goatcounter.com" async src="https://zgo.at"></script>
 </body>
 </html>
