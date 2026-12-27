@@ -4,7 +4,7 @@ const I18N = {
     nav_ref: 'Pustaka', nav_author: 'Tentang Saya', nav_feedback: 'Kritik & Saran',
     back_home: '← Kembali ke Beranda',
     hero_cta: 'Learn • Explore • Innovate →',
-    hero_by: '✍️ Rahmah Aulia Ramadhani • Sistem Informasi, UIN Sumatera Utara • Desember 2026',
+    hero_by: 'Rahmah Aulia Ramadhani • Sistem Informasi, UIN Sumatera Utara • Desember 2026',
     typed: 'Mengenal inovasi teknologi digital dari IoT, SaaS, Blockchain, VR, hingga AR.',
     toc_title: '🚀 Jelajahi Materi Teknologi',
     toc_sub1: 'Pelajari lima teknologi yang berperan dalam perkembangan dunia digital.',
